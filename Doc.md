@@ -7,12 +7,12 @@
 # 数据相关接口
 
 ## 自文档：
-### get url/events/
-### get url/events/id/
-### post url/events/
+### url/events/
+### url/events/id/
+### url/events/
 
 ## 文档
-### post url/events/id/vote/
+### url/events/id/vote/
 
 request(post):
   
@@ -24,7 +24,7 @@ response:
 
 # 认证相关接口
 
-### post auth/auth
+### auth/auth
 
 request(post):
 
