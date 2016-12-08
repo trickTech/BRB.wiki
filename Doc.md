@@ -7,12 +7,12 @@
 # 数据相关接口
 
 ## 自文档：
-### url/events/
-### url/events/id/
-### url/events/
+### /events/
+### /events/id/
+### /events/
 
 ## 文档
-### url/events/id/vote/
+### /events/id/vote/
 
 request(post):
   
@@ -37,7 +37,7 @@ response:
      'nickname': user.nickname
     }
 
-### get auth/islogin
+### auth/islogin
 
 request(get)
 
