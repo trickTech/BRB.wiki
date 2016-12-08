@@ -16,11 +16,11 @@
 
 request(post):
   
-    {'vote_value': (1|0)}
+    {“vote_value”: (1|0)}
 
 response:
 
-    {'event': '1', 'user': 2, 'vote_value': 1}
+    {”event“: 1, “user”: 2, 'vote_value': 1}
 
 # 认证相关接口
 
@@ -43,4 +43,4 @@ request(get)
 
 response:
 
-    {'is_admin': False, 'is_login': True}
+    {'is_admin': false, 'is_login': true}
