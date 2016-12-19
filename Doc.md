@@ -4,7 +4,7 @@
 - 接口异常会返回5xx的http状态码，请找@KIDJourney背锅。
 - 分页后缀 ?page=x
 - 搜索后缀 ?attr=xxx  (精确匹配）
-- 排序后缀 ?order=(asc|des)&orderby=attr
+- 排序后缀 ?order=(asc|desc)&orderby=attr
 - 红: 0 黑: 1
 
 # 数据相关接口
